@@ -119,12 +119,12 @@ const String underWeightRange = "<18.5";
 const String normalRange = "18.5-24.9";
 const String overWeight = "OverWeight";
 const String overWeightRange = "25.0-29.9";
-const String obeses = "obeese";
+const String obeses = "obese";
 const String obesesRange = ">=30";
 const String underWeightMsg = 'You need to gain weight';
 const String normalMsg = 'You have perfect weight';
-const String overWeightMsg = 'You need to to loose weight';
-const String obeseMsg = 'You must lose weigth to have health life';
+const String overWeightMsg = 'You need to loose weight';
+const String obeseMsg = 'You must lose weight to have health life';
 
 const String register = "Register";
 const String cpasswordPasswordNotMatch =
