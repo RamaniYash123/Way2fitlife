@@ -4,7 +4,7 @@ class Scr {
   static double _screenWidth;
   static double _screenHeight;
 
-  static setScreenSize(BuildContext context) {
+  static setScreFenSize(BuildContext context) {
     _screenHeight = MediaQuery.of(context).size.height;
     _screenWidth = MediaQuery.of(context).size.width;
   }

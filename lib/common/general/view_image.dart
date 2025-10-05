@@ -21,6 +21,4 @@ class ViewImage extends StatelessWidget {
       ),
     );
   }
-
-  void _closeImage() {}
 }
